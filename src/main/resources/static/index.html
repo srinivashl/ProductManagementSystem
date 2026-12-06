@@ -88,7 +88,18 @@
         <div class="modal-body">
           <input type="hidden" id="productId">
           <label class="form-label" for="productName">Product Name</label><input id="productName" maxlength="100" class="form-control mb-3" required>
-          <label class="form-label" for="category">Category</label><input id="category" maxlength="50" class="form-control mb-3" required>
+          <label class="form-label" for="category">Category</label>
+
+<select id="category" class="form-select mb-3" required>
+    <option value="">Select Category</option>
+    <option value="Electronics">Electronics</option>
+    <option value="Furniture">Furniture</option>
+    <option value="Clothing">Clothing</option>
+    <option value="Groceries">Groceries</option>
+    <option value="Books">Books</option>
+    <option value="Accessories">Accessories</option>
+    <option value="Other">Other</option>
+</select>
           <label class="form-label" for="price">Price (₹)</label><input id="price" type="number" min=".01" step=".01" class="form-control mb-3" required>
           <label class="form-label" for="quantity">Quantity</label><input id="quantity" type="number" min="0" step="1" class="form-control" required>
         </div>
